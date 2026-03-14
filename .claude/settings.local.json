@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(npm install)",
+      "Bash(del \"C:\\Users\\ravel\\Downloads\\HabilitaJa\\app\\contato\\page.tsx\")",
+      "Bash(dir \"C:\\Users\\ravel\\Downloads\\HabilitaJa\\out\")",
+      "Bash(dir \"C:\\Users\\ravel\\Downloads\\HabilitaJa\\out\\politica-de-privacidade\")",
+      "Bash(dir \"C:\\Users\\ravel\\Downloads\\HabilitaJa\\out\\termos-de-uso\")",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}
